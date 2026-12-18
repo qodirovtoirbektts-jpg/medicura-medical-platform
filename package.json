@@ -1,0 +1,12 @@
+{
+  "name": "medicura-medical-management-template",
+  "version": "1.0.0",
+  "description": "MEDICURA OS — Next-Generation Medical Management, Clinic Operations & Telehealth Web Platform",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "keywords": ["medical-management", "hospital-template", "doctor-booking", "healthcare", "telehealth", "clinic-ui"],
+  "author": "Antigravity",
+  "license": "MIT"
+}

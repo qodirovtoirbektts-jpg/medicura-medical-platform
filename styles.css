@@ -1,0 +1,806 @@
+/* ==========================================================================
+   MEDICURA OS — Healthcare & Clinical Management Design System
+   Pristine Medical Teal, Reassuring Trust, High-Contrast & Accessibility
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* Clinical Daylight (Default) */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f0fdfa;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+
+  /* Medical Accents */
+  --teal-primary: #0d9488;
+  --teal-dark: #0f766e;
+  --teal-light: #14b8a6;
+  --teal-soft: rgba(13, 148, 136, 0.1);
+  --teal-glow: rgba(13, 148, 136, 0.25);
+
+  --blue-medical: #0284c7;
+  --blue-soft: rgba(2, 132, 199, 0.1);
+
+  --red-emergency: #ef4444;
+  --red-soft: rgba(239, 68, 68, 0.1);
+  --green-vital: #10b981;
+
+  /* Borders & Shadows */
+  --border-subtle: #e2e8f0;
+  --border-medium: #cbd5e1;
+  --border-teal: rgba(13, 148, 136, 0.3);
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.09);
+  --shadow-teal: 0 10px 25px rgba(13, 148, 136, 0.15);
+
+  /* Geometry & Fonts */
+  --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+  --transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Surgeon Dark Theme (High Contrast Hospital Tech) */
+[data-theme="dark"] {
+  --bg-primary: #090d16;
+  --bg-secondary: #0f172a;
+  --bg-surface: #141e34;
+  --bg-card: #141e34;
+  --bg-card-hover: #1b2845;
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.16);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.7);
+}
+
+/* Calming Sage Mint Theme */
+[data-theme="mint"] {
+  --bg-primary: #f2f9f6;
+  --bg-secondary: #e6f4ed;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+
+  --teal-primary: #15803d;
+  --teal-dark: #166534;
+  --teal-soft: rgba(21, 128, 61, 0.1);
+  --teal-glow: rgba(21, 128, 61, 0.2);
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background-color var(--transition), color var(--transition);
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-teal { color: var(--teal-primary); }
+.text-emergency { color: var(--red-emergency); }
+
+/* ==========================================================================
+   TOP EMERGENCY STATUS BAR
+   ========================================================================== */
+.hospital-ticker-bar {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.6rem 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.ticker-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ticker-metrics {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.ticker-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.live-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green-vital);
+  box-shadow: 0 0 8px var(--green-vital);
+  animation: pulseHealth 1.8s infinite;
+}
+@keyframes pulseHealth {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  50% { transform: scale(1.3); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.8; }
+}
+
+.emergency-hotline {
+  color: var(--red-emergency);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   NAVIGATION
+   ========================================================================== */
+.medical-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.brand-cross-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: var(--teal-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 900;
+  box-shadow: var(--shadow-teal);
+}
+
+.brand-title-text {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.brand-subtext {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--teal-primary);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.nav-menu-links {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  list-style: none;
+}
+
+.nav-menu-links a {
+  text-decoration: none;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+.nav-menu-links a:hover {
+  color: var(--teal-primary);
+}
+
+.nav-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Theme Switcher */
+.theme-selector-pill {
+  display: flex;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 3px;
+  gap: 2px;
+}
+.theme-btn-mini {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  transition: all var(--transition);
+}
+.theme-btn-mini.active {
+  background: var(--bg-surface);
+  color: var(--teal-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Buttons */
+.btn-med {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-main);
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all var(--transition);
+  border: none;
+}
+
+.btn-teal {
+  background: var(--teal-primary);
+  color: #ffffff;
+  box-shadow: var(--shadow-teal);
+}
+.btn-teal:hover {
+  background: var(--teal-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.28);
+}
+
+.btn-outline-teal {
+  background: transparent;
+  color: var(--teal-primary);
+  border: 1px solid var(--teal-primary);
+}
+.btn-outline-teal:hover {
+  background: var(--teal-soft);
+  transform: translateY(-2px);
+}
+
+.btn-med-sm {
+  padding: 0.45rem 1rem;
+  font-size: 0.84rem;
+  border-radius: var(--radius-sm);
+}
+
+/* ==========================================================================
+   HERO CLINICAL SECTION
+   ========================================================================== */
+.hero-medical {
+  padding: 80px 0 60px;
+  background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+}
+
+.hero-layout-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.hero-pill-clinical {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-teal);
+  padding: 0.35rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-h1-med {
+  font-size: clamp(2.6rem, 5vw, 4.2rem);
+  line-height: 1.12;
+  margin-bottom: 1.25rem;
+}
+
+.hero-desc-med {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 2.2rem;
+  max-width: 620px;
+}
+
+/* Live ECG Vitals Card on Hero */
+.vitals-preview-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.vitals-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.75rem;
+}
+
+.ecg-wave-box {
+  height: 60px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+}
+.ecg-line-svg {
+  width: 100%;
+  height: 100%;
+  stroke: var(--teal-primary);
+  stroke-width: 2.5;
+  fill: none;
+  stroke-dasharray: 400;
+  animation: ecgBeat 3s linear infinite;
+}
+@keyframes ecgBeat {
+  0% { stroke-dashoffset: 400; }
+  100% { stroke-dashoffset: 0; }
+}
+
+.vitals-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.vital-stat-cell {
+  background: var(--bg-primary);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem;
+  text-align: center;
+}
+.vital-val {
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+}
+.vital-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-top: 0.2rem;
+}
+
+/* ==========================================================================
+   ⭐ INTERACTIVE SYMPTOM TRIAGE & DEPARTMENT RECOMMENDER
+   ========================================================================== */
+.section-clinical {
+  padding: 90px 0;
+  position: relative;
+}
+
+.section-title-center {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 3rem;
+}
+.badge-tag-clinical {
+  display: inline-block;
+  background: var(--teal-soft);
+  color: var(--teal-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.85rem;
+  border-radius: var(--radius-pill);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.75rem;
+}
+
+.triage-engine-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 3rem;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.symptom-chips-matrix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.5rem 0 2rem;
+}
+.symptom-chip {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 0.5rem 1.1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.symptom-chip:hover {
+  border-color: var(--teal-primary);
+  color: var(--teal-primary);
+}
+.symptom-chip.selected {
+  background: var(--teal-primary);
+  color: #ffffff;
+  border-color: var(--teal-primary);
+  box-shadow: var(--shadow-teal);
+}
+
+.triage-result-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-teal);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem;
+}
+.triage-urgency-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+.urgency-routine { background: rgba(13, 148, 136, 0.15); color: var(--teal-dark); }
+.urgency-priority { background: rgba(239, 68, 68, 0.15); color: var(--red-emergency); }
+
+/* ==========================================================================
+   DOCTORS & SPECIALISTS DIRECTORY
+   ========================================================================== */
+.dept-filter-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+.dept-filter-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-main);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.dept-filter-btn:hover {
+  border-color: var(--teal-primary);
+  color: var(--teal-primary);
+}
+.dept-filter-btn.active {
+  background: var(--teal-primary);
+  color: #ffffff;
+  border-color: var(--teal-primary);
+  box-shadow: var(--shadow-teal);
+}
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 2rem;
+}
+
+.doctor-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.8rem;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+.doctor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-teal);
+}
+
+.doctor-header {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+.doctor-avatar-box {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--teal-primary);
+}
+.doctor-avatar-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.doctor-name {
+  font-size: 1.25rem;
+  margin-bottom: 0.2rem;
+}
+.doctor-specialty {
+  color: var(--teal-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.doctor-credentials {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.doctor-stats-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.25rem;
+  font-size: 0.84rem;
+}
+
+.doctor-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* ==========================================================================
+   BMI & PREVENTATIVE HEALTH LAB
+   ========================================================================== */
+.bmi-wrapper-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 3rem;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.bmi-slider-group {
+  margin-bottom: 1.8rem;
+}
+.bmi-slider-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: var(--bg-primary);
+  border-radius: var(--radius-pill);
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--teal-primary);
+  cursor: pointer;
+  box-shadow: var(--shadow-teal);
+  border: 2px solid #ffffff;
+}
+
+.bmi-result-panel {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-teal);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem;
+  text-align: center;
+}
+.bmi-score-big {
+  font-family: var(--font-mono);
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--teal-dark);
+  line-height: 1;
+  margin: 0.6rem 0;
+}
+
+/* ==========================================================================
+   MODAL: APPOINTMENT SCHEDULER & DIGITAL PATIENT PASS
+   ========================================================================== */
+.medical-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--transition);
+}
+.medical-modal-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.medical-modal-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  max-width: 620px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(20px);
+  transition: transform var(--transition);
+}
+.medical-modal-backdrop.open .medical-modal-card {
+  transform: translateY(0);
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.modal-close-btn:hover {
+  color: var(--teal-primary);
+}
+
+.modal-form-body {
+  padding: 2rem;
+}
+
+/* Toast */
+.med-toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 3000;
+  background: var(--teal-dark);
+  color: #ffffff;
+  padding: 0.9rem 1.6rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.92rem;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(140%);
+  transition: transform var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  pointer-events: none;
+}
+.med-toast.show {
+  transform: translateY(0);
+}
+
+/* Footer */
+.site-footer-med {
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  padding: 70px 0 30px;
+  color: var(--text-secondary);
+}
+.footer-med-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3.5rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-layout-grid { grid-template-columns: 1fr; }
+  .triage-engine-box { grid-template-columns: 1fr; }
+  .bmi-wrapper-card { grid-template-columns: 1fr; }
+  .footer-med-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-menu-links { display: none; }
+  .doctors-grid { grid-template-columns: 1fr; }
+  .footer-med-grid { grid-template-columns: 1fr; }
+}
