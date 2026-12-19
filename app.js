@@ -1,93 +1,93 @@
 /**
- * MEDICURA OS — Healthcare & Clinical Management Platform
+ * Davo klinikasi — Healthcare & Clinical Management Platform
  * Interactive Triage, BMI Assessment & Doctor Scheduling
  */
 
 const DOCTORS = [
   {
     id: 1,
-    name: "Dr. Sarah Jenkins, MD, FACC",
+    name: "Dr. Nodira Qosimova",
     dept: "cardiology",
     deptLabel: "Cardiovascular Medicine",
-    title: "Chief Medical Officer & Cardiologist",
-    credentials: "Johns Hopkins Fellow • 18+ Years",
-    rating: "4.9★ (380 reviews)",
+    title: "Bosh shifokor, kardiolog",
+    credentials: "Toshkent tibbiyot akademiyasi • 18 yil",
+    rating: "380 ta qabul shu yil",
     fee: "$180",
-    slot: "Today at 2:30 PM",
+    slot: "Bugun, 14:30",
     image: "./assets/images/doctor-hero.jpg"
   },
   {
     id: 2,
-    name: "Dr. Marcus Vance, MD, PhD",
+    name: "Dr. Bahrom Toʻxtayev",
     dept: "neurology",
-    deptLabel: "Neurology & Brain Health",
-    title: "Head of Cognitive Neurology",
-    credentials: "Harvard Medical School • 14+ Years",
-    rating: "4.9★ (290 reviews)",
+    deptLabel: "Nevrologiya",
+    title: "Nevrolog",
+    credentials: "Samarqand tibbiyot universiteti • 14 yil",
+    rating: "290 ta qabul shu yil",
     fee: "$210",
-    slot: "Tomorrow at 10:00 AM",
+    slot: "Ertaga, 10:00",
     image: "./assets/images/clinic-suite.jpg"
   },
   {
     id: 3,
-    name: "Dr. Aaliyah Patel, MD, FAAP",
+    name: "Dr. Shahlo Ergasheva",
     dept: "pediatrics",
-    deptLabel: "Pediatrics & Child Wellness",
-    title: "Director of Pediatric Care",
-    credentials: "Stanford Children's Health • 12+ Years",
-    rating: "5.0★ (410 reviews)",
+    deptLabel: "Pediatriya",
+    title: "Pediatr",
+    credentials: "Pediatriya instituti • 12 yil",
+    rating: "410 ta qabul shu yil",
     fee: "$150",
-    slot: "Today at 4:15 PM",
+    slot: "Bugun, 16:15",
     image: "./assets/images/doctor-hero.jpg"
   },
   {
     id: 4,
-    name: "Dr. Henrik Lindholm, MD",
+    name: "Dr. Ulugʻbek Hamroyev",
     dept: "orthopedics",
-    deptLabel: "Orthopedics & Sports Medicine",
+    deptLabel: "Ortopediya",
     title: "Chief Orthopedic Surgeon",
-    credentials: "Karolinska Institute • 16+ Years",
-    rating: "4.8★ (320 reviews)",
+    credentials: "Travmatologiya instituti • 16 yil",
+    rating: "320 ta qabul shu yil",
     fee: "$195",
-    slot: "Friday at 11:30 AM",
+    slot: "Juma, 11:30",
     image: "./assets/images/clinic-suite.jpg"
   }
 ];
 
 const SYMPTOM_RULES = {
   "chest-pain": {
-    dept: "Adult Cardiovascular Unit",
-    urgency: "Priority Triage",
+    dept: "Kardiologiya",
+    urgency: "Tavsiya",
     urgencyClass: "urgency-priority",
-    doctor: "Dr. Sarah Jenkins, MD, FACC",
-    wait: "Immediate On-Call / Telehealth"
+    doctor: "Dr. Nodira Qosimova",
+    wait: "Bugun, navbatsiz"
   },
   "migraine": {
-    dept: "Neurology & Brain Health Center",
+    dept: "Nevrologiya",
     urgency: "Specialist Review",
     urgencyClass: "urgency-routine",
-    doctor: "Dr. Marcus Vance, MD, PhD",
+    doctor: "Dr. Bahrom Toʻxtayev",
     wait: "Available Tomorrow 10:00 AM"
   },
   "child-fever": {
     dept: "Pediatric Urgent Care",
     urgency: "Prompt Attention",
     urgencyClass: "urgency-priority",
-    doctor: "Dr. Aaliyah Patel, MD, FAAP",
-    wait: "Available Today at 4:15 PM"
+    doctor: "Dr. Shahlo Ergasheva",
+    wait: "Bugun, 16:15 da boʻsh"
   },
   "joint-pain": {
-    dept: "Orthopedic & Spine Institute",
+    dept: "Ortopediya",
     urgency: "Routine Consultation",
     urgencyClass: "urgency-routine",
-    doctor: "Dr. Henrik Lindholm, MD",
+    doctor: "Dr. Ulugʻbek Hamroyev",
     wait: "Available Friday 11:30 AM"
   },
   "checkup": {
-    dept: "Preventative Health & Longevity",
+    dept: "Profilaktik koʻrik",
     urgency: "General Care",
     urgencyClass: "urgency-routine",
-    doctor: "Dr. Sarah Jenkins, MD, FACC",
+    doctor: "Dr. Nodira Qosimova",
     wait: "Open Scheduling"
   }
 };
@@ -152,16 +152,16 @@ function renderDoctors() {
         </div>
       </div>
       <div class="doctor-stats-row">
-        <span>⭐ ${doc.rating}</span>
+        <span><i class="fa-solid fa-star" aria-hidden="true"></i> ${doc.rating}</span>
         <span>Consultation: <strong>${doc.fee}</strong></span>
         <span style="color: var(--teal-primary); font-weight: 700;">${doc.slot}</span>
       </div>
       <div class="doctor-footer">
-        <button class="btn-med btn-outline-teal btn-med-sm" onclick="showToast('Viewing Dr. ${doc.name} clinical dossier...')">
+        <button class="btn-med btn-outline-teal btn-med-sm" onclick="showToast('${doc.name}: shifokor haqida maʼlumot ochilmoqda')">
           Doctor Profile
         </button>
         <button class="btn-med btn-teal btn-med-sm book-appt-trigger" data-doctor-name="${doc.name}">
-          Book Appointment
+          Qabulga yozilish
         </button>
       </div>
     `;
@@ -210,7 +210,7 @@ function initSymptomTriage() {
         badge.className = `triage-urgency-badge ${rule.urgencyClass}`;
       }
 
-      showToast(`Triage updated: routing to ${rule.dept}`);
+      showToast(`Tavsiya qilingan boʻlim: ${rule.dept}`);
     });
   });
 }
@@ -244,22 +244,22 @@ function calculateBmi() {
   const catEl = document.getElementById('bmiCategoryBadge');
   const adviceEl = document.getElementById('bmiAdviceText');
 
-  let cat = "Normal Weight (Optimal)";
+  let cat = "Meʼyoriy vazn";
   let color = "var(--green-vital)";
-  let advice = "Your metabolic vitals and BMI are in the clinical sweet spot. Maintain regular cardiovascular exercise and 2.5L daily hydration.";
+  let advice = "Vazningiz meʼyorda. Haftada 3–4 marta yurish va yetarli suv ichish yetadi.";
 
   if (bmi < 18.5) {
     cat = "Underweight";
     color = "var(--blue-medical)";
-    advice = "Slightly below target lean body mass. We recommend consulting our nutrition team to optimize high-density protein intake.";
+    advice = "Vazn biroz kam. Ovqatlanishni dietolog bilan koʻrib chiqish foydali.";
   } else if (bmi >= 25 && bmi < 30) {
-    cat = "Overweight (Mild Risk)";
+    cat = "Ortiqcha vazn";
     color = "#f59e0b";
-    advice = "Mildly elevated metabolic load. Moderate daily aerobic sessions (30 mins) can reduce cardiovascular risk by up to 28%.";
+    advice = "Vazn biroz ortiq. Har kuni 30 daqiqa piyoda yurish yaxshi natija beradi.";
   } else if (bmi >= 30) {
     cat = "High Metabolic Index";
     color = "var(--red-emergency)";
-    advice = "Elevated risk for hypertension. We recommend scheduling an integrated lipid and blood glucose screening with our clinical staff.";
+    advice = "Bosim va qand xavfi yuqori. Qon tahlili topshirib, shifokorga koʻrinishni maslahat beramiz.";
   }
 
   if (catEl) {
@@ -285,7 +285,7 @@ function initModals() {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       closeAllModals();
-      showToast('Appointment Confirmed! Digital Patient Pass with QR code generated. 🩺');
+      showToast('Qabulga yozildingiz. Tasdiqlash uchun qabulxona qoʻngʻiroq qiladi.');
     });
   }
 

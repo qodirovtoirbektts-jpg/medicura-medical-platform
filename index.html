@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="uz" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MEDICURA OS — Healthcare & Clinical Management Web Platform</title>
-  <meta name="description" content="State-of-the-art medical management platform, clinic appointment scheduling, smart symptom triage, and real-time patient health telemetry.">
-  <meta name="keywords" content="Medical Management, Hospital Website, Clinic UI, Doctor Booking, Telehealth, Healthcare Dashboard, EHR">
+  <title>Davo klinikasi — Mirzo Ulugʻbek tumanidagi oilaviy klinika</title>
+  <meta name="description" content="Davo klinikasi, Mirzo Ulugʻbek tumani: shifokor qabuliga onlayn yozilish, video qabul va tahlil natijalari.">
+  <meta name="keywords" content="klinika, shifokor qabuli, Toshkent, oilaviy shifokor, pediatr">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="MEDICURA OS — Modern Medical Management">
-  <meta property="og:description" content="Precision clinical care, smart symptom triage, and on-demand telehealth appointments.">
+  <meta property="og:title" content="Davo klinikasi — oilaviy klinika">
+  <meta property="og:description" content="Butun oila uchun bitta klinika: qabul, tahlillar va video qabul.">
   <meta property="og:image" content="./assets/images/doctor-hero.jpg">
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d9488'/><path d='M38 20 h24 v24 h24 v16 h-24 v24 h-24 v-24 h-24 v-16 h24 z' fill='%23ffffff'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='34' font-weight='700' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -28,19 +29,19 @@
       <div class="ticker-metrics">
         <div class="ticker-stat">
           <span class="live-pulse-dot"></span>
-          <span>ER Wait Time: <strong style="color: var(--teal-dark);">8 Mins</strong></span>
+          <span>Qabulxonada navbat: <strong style="color: var(--teal-dark);">8 daqiqa</strong></span>
         </div>
         <div class="ticker-stat">
-          <span>ICU Capacity: <strong>88% Available</strong></span>
+          <span>Statsionarda boʻsh joy: <strong>11 ta</strong></span>
         </div>
         <div class="ticker-stat">
-          <span>On-Call Telehealth Specialists: <strong>42 Active Online</strong></span>
+          <span>Hozir video qabulda: <strong>3 ta shifokor</strong></span>
         </div>
       </div>
 
       <a href="tel:911" class="emergency-hotline">
         <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        <span>24/7 Clinical Emergency: 911 / 103</span>
+        <span>Tez yordam: 103</span>
       </a>
     </div>
   </div>
@@ -50,34 +51,34 @@
        ========================================================================== -->
   <header class="medical-nav">
     <div class="container nav-container">
-      <a href="#" class="brand-wrapper" aria-label="Medicura OS Home">
+      <a href="#" class="brand-wrapper" aria-label="Davo klinikasi bosh sahifasi">
         <div class="brand-cross-icon">✚</div>
         <div>
-          <span class="brand-title-text">MEDICURA</span>
-          <span class="brand-subtext">CLINICAL OS</span>
+          <span class="brand-title-text">Davo</span>
+          <span class="brand-subtext">klinikasi</span>
         </div>
       </a>
 
-      <nav aria-label="Clinical Navigation">
+      <nav aria-label="Asosiy menyu">
         <ul class="nav-menu-links">
-          <li><a href="#specialists">Specialists</a></li>
-          <li><a href="#triage">Symptom Triage</a></li>
-          <li><a href="#bmi-lab">BMI Lab</a></li>
-          <li><a href="#departments">Departments</a></li>
-          <li><a href="#portal">Patient Portal</a></li>
+          <li><a href="#specialists">Shifokorlar</a></li>
+          <li><a href="#triage">Belgilar</a></li>
+          <li><a href="#bmi-lab">BMI</a></li>
+          <li><a href="#departments">Boʻlimlar</a></li>
+          <li><a href="#portal">Bemor kabineti</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions-group">
         <!-- Theme Switcher -->
-        <div class="theme-selector-pill" role="group" aria-label="Color Palette">
-          <button class="theme-btn-mini active" data-theme-key="light" title="Clinical Daylight">🏥 Day</button>
-          <button class="theme-btn-mini" data-theme-key="dark" title="Surgeon Dark">🩺 Dark</button>
-          <button class="theme-btn-mini" data-theme-key="mint" title="Calming Sage">🌿 Mint</button>
+        <div class="theme-selector-pill" role="group" aria-label="Rang">
+          <button class="theme-btn-mini active" data-theme-key="light" title="Kunduzgi"><i class="fa-solid fa-hospital" aria-hidden="true"></i> Kun</button>
+          <button class="theme-btn-mini" data-theme-key="dark" title="Tungi"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i> Tun</button>
+          <button class="theme-btn-mini" data-theme-key="mint" title="Yashil"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Yashil</button>
         </div>
 
-        <button class="btn-med btn-teal btn-med-sm" onclick="openAppointmentModal('Dr. Sarah Jenkins')">
-          Book Appointment
+        <button class="btn-med btn-teal btn-med-sm" onclick="openAppointmentModal('Dr. Nodira Qosimova')">
+          Qabulga yozilish
         </button>
       </div>
     </div>
@@ -90,30 +91,30 @@
     <div class="container hero-layout-grid">
       <div>
         <div class="hero-pill-clinical">
-          <span>🛡️ Certified Joint Commission Accredited Center</span>
+          <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Mirzo Ulugʻbek tumani, 2014-yildan</span>
         </div>
 
         <h1 class="hero-h1-med">
-          Precision Medicine, <br>
-          <span class="text-teal">Compassionate Healthcare.</span>
+          Butun oila uchun <br>
+          <span class="text-teal">bitta klinika.</span>
         </h1>
 
         <p class="hero-desc-med">
-          Connecting patients with premier board-certified physicians, instant automated symptom triage, digital health records, and HD telehealth consultations.
+          Kardiolog, nevrolog, pediatr va ortoped bir binoda. Tahlillar shu yerda olinadi, natijalar Telegramʼga keladi.
         </p>
 
         <!-- Fast Appointment Finder -->
         <div style="background: var(--bg-surface); padding: 0.6rem; border-radius: var(--radius-md); box-shadow: var(--shadow-md); border: 1px solid var(--border-subtle); display: flex; gap: 0.6rem; margin-bottom: 2rem;">
-          <input type="text" placeholder="Search doctor, condition, or specialty..." style="flex: 1; border: none; background: transparent; padding: 0.5rem 1rem; font-family: var(--font-main); font-size: 0.95rem; outline: none;">
+          <input type="text" placeholder="Shifokor yoki mutaxassislik" style="flex: 1; border: none; background: transparent; padding: 0.5rem 1rem; font-family: var(--font-main); font-size: 0.95rem; outline: none;">
           <button class="btn-med btn-teal" onclick="openAppointmentModal()">
-            Find Care Now
+            Shifokor tanlash
           </button>
         </div>
 
         <div style="display: flex; gap: 2rem; color: var(--text-secondary); font-size: 0.88rem;">
-          <div><strong>120,000+</strong> Patients Served</div>
-          <div><strong>99.2%</strong> Care Satisfaction</div>
-          <div><strong>15+</strong> Specialized Units</div>
+          <div><strong>2014</strong> yildan beri ochiq</div>
+          <div><strong>4</strong> mutaxassis va laboratoriya</div>
+          <div><strong>8:00 – 20:00</strong> har kuni</div>
         </div>
       </div>
 
@@ -121,10 +122,10 @@
       <div class="vitals-preview-card">
         <div class="vitals-header-row">
           <div>
-            <div style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Real-Time Patient Telemetry</div>
-            <h4 style="font-size: 1.15rem;">Cardiovascular Vitals Stream</h4>
+            <div style="font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase;">Kardiomonitor namunasi</div>
+            <h4 style="font-size: 1.15rem;">Yurak koʻrsatkichlari</h4>
           </div>
-          <span class="badge-tag-clinical" style="margin: 0;">● Live Signal</span>
+          <span class="badge-tag-clinical" style="margin: 0;">● Namuna</span>
         </div>
 
         <!-- SVG ECG Waveform -->
@@ -137,17 +138,17 @@
         <div class="vitals-metrics-grid">
           <div class="vital-stat-cell">
             <div class="vital-val">72 <span style="font-size: 0.8rem; font-weight: 500;">BPM</span></div>
-            <div class="vital-label">Resting Heart Rate</div>
+            <div class="vital-label">Tinch holatda puls</div>
           </div>
 
           <div class="vital-stat-cell">
             <div class="vital-val" style="color: var(--blue-medical);">99 <span style="font-size: 0.8rem; font-weight: 500;">%</span></div>
-            <div class="vital-label">Blood Oxygen (SpO2)</div>
+            <div class="vital-label">Qondagi kislorod</div>
           </div>
 
           <div class="vital-stat-cell">
             <div class="vital-val" style="color: var(--teal-dark);">120/80</div>
-            <div class="vital-label">Blood Pressure</div>
+            <div class="vital-label">Qon bosimi</div>
           </div>
         </div>
       </div>
@@ -160,54 +161,54 @@
   <section class="section-clinical" id="triage">
     <div class="container">
       <div class="section-title-center">
-        <span class="badge-tag-clinical">Automated Clinical Intake</span>
-        <h2 style="font-size: 2.4rem;">Smart Symptom Triage & Routing</h2>
+        <span class="badge-tag-clinical">Qaysi shifokorga borish kerak?</span>
+        <h2 style="font-size: 2.4rem;">Belgi boʻyicha shifokor tanlash</h2>
         <p style="color: var(--text-secondary); font-size: 1.05rem;">
-          Select your primary symptom to receive instant clinical department routing and recommended on-call physician matching.
+          Sizni nima bezovta qilyapti? Belgini tanlang — qaysi boʻlimga yozilish kerakligini aytamiz. Bu tashxis emas.
         </p>
       </div>
 
       <div class="triage-engine-box">
         <div>
-          <h3 style="font-size: 1.35rem; margin-bottom: 0.5rem;">Select Primary Symptom:</h3>
-          <p style="color: var(--text-muted); font-size: 0.9rem;">Click any symptom below for instantaneous algorithmic routing:</p>
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.5rem;">Asosiy belgi:</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Bittasini tanlang:</p>
 
           <div class="symptom-chips-matrix">
-            <button class="symptom-chip selected" data-symptom="chest-pain">Chest Tightness / Flutter</button>
-            <button class="symptom-chip" data-symptom="migraine">Severe Persistent Migraine</button>
-            <button class="symptom-chip" data-symptom="child-fever">Pediatric Fever & Cough</button>
-            <button class="symptom-chip" data-symptom="joint-pain">Knee & Joint Stiffness</button>
-            <button class="symptom-chip" data-symptom="checkup">Annual Preventative Physical</button>
+            <button class="symptom-chip selected" data-symptom="chest-pain">Koʻkrakda siqilish, yurak tez urishi</button>
+            <button class="symptom-chip" data-symptom="migraine">Uzoq davom etayotgan bosh ogʻrigʻi</button>
+            <button class="symptom-chip" data-symptom="child-fever">Bolada isitma va yoʻtal</button>
+            <button class="symptom-chip" data-symptom="joint-pain">Tizza yoki boʻgʻim ogʻrigʻi</button>
+            <button class="symptom-chip" data-symptom="checkup">Yillik profilaktik koʻrik</button>
           </div>
 
           <div style="font-size: 0.85rem; color: var(--text-muted);">
-            ⚠️ Note: If you are experiencing severe breathing failure or loss of consciousness, call 911 immediately.
+            <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Nafas yetishmasa yoki odam hushini yoʻqotsa, kutmang — 103 ga qoʻngʻiroq qiling.
           </div>
         </div>
 
         <!-- Triage Result Card -->
         <div class="triage-result-card">
-          <span class="triage-urgency-badge urgency-priority" id="triageBadge">Priority Triage</span>
+          <span class="triage-urgency-badge urgency-priority" id="triageBadge">Tavsiya</span>
 
           <div style="font-size: 0.78rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.3rem;">
-            Recommended Department:
+            Boʻlim:
           </div>
           <h4 id="triageDeptName" style="font-size: 1.4rem; color: var(--teal-dark); margin-bottom: 1.2rem;">
-            Adult Cardiovascular Unit
+            Kardiologiya
           </h4>
 
           <div style="margin-bottom: 0.8rem; font-size: 0.92rem;">
-            <span style="color: var(--text-muted);">Assigned Specialist:</span><br>
-            <strong id="triageDoctorName">Dr. Sarah Jenkins, MD, FACC</strong>
+            <span style="color: var(--text-muted);">Shifokor:</span><br>
+            <strong id="triageDoctorName">Dr. Nodira Qosimova</strong>
           </div>
 
           <div style="margin-bottom: 1.5rem; font-size: 0.92rem;">
-            <span style="color: var(--text-muted);">Estimated Triage Wait:</span><br>
-            <strong id="triageWaitTime" style="color: var(--teal-primary);">Immediate On-Call / Telehealth</strong>
+            <span style="color: var(--text-muted);">Qachon:</span><br>
+            <strong id="triageWaitTime" style="color: var(--teal-primary);">Bugun, navbatsiz</strong>
           </div>
 
           <button class="btn-med btn-teal" onclick="openAppointmentModal(document.getElementById('triageDoctorName').textContent)" style="width: 100%;">
-            Schedule Triage Appointment →
+            Shu shifokorga yozilish →
           </button>
         </div>
       </div>
@@ -220,20 +221,20 @@
   <section class="section-clinical" id="specialists" style="background: var(--bg-secondary);">
     <div class="container">
       <div class="section-title-center">
-        <span class="badge-tag-clinical">Board-Certified Faculty</span>
-        <h2 style="font-size: 2.4rem;">Meet Our Leading Physicians</h2>
+        <span class="badge-tag-clinical">Shifokorlar</span>
+        <h2 style="font-size: 2.4rem;">Kimning qabuliga yozilasiz</h2>
         <p style="color: var(--text-secondary); font-size: 1.05rem;">
-          Trained at the world's most prestigious medical universities, delivering evidence-based patient outcomes.
+          Har bir shifokorning yaqin boʻsh vaqti koʻrsatilgan. Kartochkadagi tugma orqali shu vaqtga yozilasiz.
         </p>
       </div>
 
       <!-- Department Filter Pills -->
       <div class="dept-filter-row">
-        <button class="dept-filter-btn active" data-dept="all">All Specialties (4)</button>
-        <button class="dept-filter-btn" data-dept="cardiology">Cardiology</button>
-        <button class="dept-filter-btn" data-dept="neurology">Neurology</button>
-        <button class="dept-filter-btn" data-dept="pediatrics">Pediatrics</button>
-        <button class="dept-filter-btn" data-dept="orthopedics">Orthopedics</button>
+        <button class="dept-filter-btn active" data-dept="all">Hammasi (4)</button>
+        <button class="dept-filter-btn" data-dept="cardiology">Kardiologiya</button>
+        <button class="dept-filter-btn" data-dept="neurology">Nevrologiya</button>
+        <button class="dept-filter-btn" data-dept="pediatrics">Pediatriya</button>
+        <button class="dept-filter-btn" data-dept="orthopedics">Ortopediya</button>
       </div>
 
       <!-- Dynamic Doctors Grid -->
@@ -249,10 +250,10 @@
   <section class="section-clinical" id="bmi-lab">
     <div class="container">
       <div class="section-title-center">
-        <span class="badge-tag-clinical">Preventative Wellness</span>
-        <h2 style="font-size: 2.4rem;">Metabolic & BMI Health Calculator</h2>
+        <span class="badge-tag-clinical">Oʻzingizni tekshiring</span>
+        <h2 style="font-size: 2.4rem;">Tana massasi indeksi (BMI)</h2>
         <p style="color: var(--text-secondary); font-size: 1.05rem;">
-          Evaluate your body mass index and receive personalized clinical lifestyle adjustments.
+          Boʻy va vazningizni kiriting — vazningiz meʼyordami, bilib olasiz.
         </p>
       </div>
 
@@ -261,7 +262,7 @@
           <!-- Height Slider -->
           <div class="bmi-slider-group">
             <div class="bmi-slider-header">
-              <label for="bmiHeight">Body Height</label>
+              <label for="bmiHeight">Boʻy</label>
               <span id="valHeight" style="color: var(--teal-primary); font-family: var(--font-mono); font-weight: 700;">175 cm</span>
             </div>
             <input type="range" id="bmiHeight" min="130" max="215" step="1" value="175">
@@ -270,31 +271,31 @@
           <!-- Weight Slider -->
           <div class="bmi-slider-group">
             <div class="bmi-slider-header">
-              <label for="bmiWeight">Body Weight</label>
+              <label for="bmiWeight">Vazn</label>
               <span id="valWeight" style="color: var(--teal-primary); font-family: var(--font-mono); font-weight: 700;">70 kg</span>
             </div>
             <input type="range" id="bmiWeight" min="40" max="150" step="1" value="70">
           </div>
 
           <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
-            *Calculated according to World Health Organization (WHO) and American College of Sports Medicine physiological formulas.
+            *JSST formulasi boʻyicha hisoblanadi. Aniq xulosani shifokor beradi.
           </p>
         </div>
 
         <!-- Calculated BMI Output -->
         <div class="bmi-result-panel">
           <div style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700;">
-            Calculated Body Mass Index
+            Sizning BMI
           </div>
           <div class="bmi-score-big" id="bmiScoreDisplay">22.9</div>
           <div id="bmiCategoryBadge" style="font-weight: 800; font-size: 1.1rem; margin-bottom: 1rem;">
-            Normal Weight (Optimal)
+            Meʼyoriy vazn
           </div>
           <p id="bmiAdviceText" style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem;">
-            Your metabolic vitals and BMI are in the clinical sweet spot. Maintain regular cardiovascular exercise and 2.5L daily hydration.
+            Vazningiz meʼyorda. Haftada 3–4 marta yurish va yetarli suv ichish yetadi.
           </p>
           <button class="btn-med btn-outline-teal" onclick="openAppointmentModal('Nutrition & Metabolism Consult')">
-            Consult Clinical Nutritionist →
+            Dietolog maslahati →
           </button>
         </div>
       </div>
@@ -307,40 +308,40 @@
   <section class="section-clinical" id="departments" style="background: var(--bg-secondary);">
     <div class="container">
       <div class="section-title-center">
-        <span class="badge-tag-clinical">Enterprise Hospital Systems</span>
-        <h2 style="font-size: 2.4rem;">Connected Clinical Ecosystem</h2>
+        <span class="badge-tag-clinical">Klinikada qanday ishlaymiz</span>
+        <h2 style="font-size: 2.4rem;">Qogʻozbozlikni kamaytirdik</h2>
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
         <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
-          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;">📋</div>
-          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Unified EHR Interoperability</h3>
+          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-clipboard" aria-hidden="true"></i></div>
+          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Bitta bemor kartasi</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary);">
-            Instant seamless medical record synchronization via HL7 FHIR APIs across hospitals and outpatient clinics.
+            Har bir shifokor oldingi qabullaringiz va tahlillaringizni koʻrib turadi — bir narsani ikki marta aytish shart emas.
           </p>
         </div>
 
         <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
-          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;">🔒</div>
-          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">HIPAA Tier-4 Encrypted Vault</h3>
+          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
+          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Maʼlumotlar maxfiy</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary);">
-            AES-256 patient data encryption at rest and in transit, audited by third-party healthcare security compliance.
+            Kartangizni faqat sizni davolayotgan shifokor koʻradi. Natijalar faqat sizning raqamingizga yuboriladi.
           </p>
         </div>
 
         <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
-          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;">📱</div>
-          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Telehealth HD Video Suite</h3>
+          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
+          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Video qabul</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary);">
-            Browser-based zero-download virtual consultations with integrated screen sharing and live vitals telemetry.
+            Takroriy qabul uchun kelish shart emas: shifokor bilan telefon orqali video aloqada gaplashasiz.
           </p>
         </div>
 
         <div style="background: var(--bg-surface); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-sm);">
-          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;">💊</div>
-          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Digital e-Prescriptions</h3>
+          <div style="font-size: 1.8rem; margin-bottom: 0.8rem;"><i class="fa-solid fa-pills" aria-hidden="true"></i></div>
+          <h3 style="font-size: 1.2rem; margin-bottom: 0.4rem;">Elektron retsept</h3>
           <p style="font-size: 0.9rem; color: var(--text-secondary);">
-            Automated prescription transmission directly to licensed pharmacies with QR code fraud prevention.
+            Retsept QR kod bilan Telegramʼga keladi, istalgan dorixonada koʻrsatasiz.
           </p>
         </div>
       </div>
@@ -357,56 +358,57 @@
           <div class="brand-wrapper" style="margin-bottom: 1rem;">
             <div class="brand-cross-icon">✚</div>
             <div>
-              <span class="brand-title-text">MEDICURA</span>
-              <span class="brand-subtext">CLINICAL OS</span>
+              <span class="brand-title-text">Davo</span>
+              <span class="brand-subtext">klinikasi</span>
             </div>
           </div>
           <p style="font-size: 0.88rem; line-height: 1.7; max-width: 320px; color: var(--text-secondary);">
-            A state-of-the-art medical operations system designed for hospitals, specialist clinics, and modern telehealth networks.
+            Mirzo Ulugʻbek tumanidagi oilaviy klinika: kattalar va bolalar qabuli, laboratoriya va UZI.
           </p>
         </div>
 
         <div>
-          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Clinical Services</h4>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Xizmatlar</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.88rem;">
-            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Cardiovascular Surgery</a></li>
-            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Neurology & MRI Diagnostics</a></li>
-            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Pediatric Intensive Care</a></li>
-            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Sports Orthopedics</a></li>
+            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Kardiologiya</a></li>
+            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Nevrologiya</a></li>
+            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Pediatriya</a></li>
+            <li><a href="#specialists" style="color: var(--text-secondary); text-decoration: none;">Ortopediya</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Patient Portal</h4>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Bemor kabineti</h4>
           <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.88rem;">
-            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Digital Intake Form</a></li>
-            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Lab & Bloodwork Results</a></li>
-            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Prescription Refills</a></li>
-            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Insurance Verification</a></li>
+            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Qabulga yozilish</a></li>
+            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Tahlil natijalari</a></li>
+            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Retseptni yangilash</a></li>
+            <li><a href="#triage" style="color: var(--text-secondary); text-decoration: none;">Sugʻurta polisi</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Clinical Emergency</h4>
+          <h4 style="font-size: 1rem; margin-bottom: 1rem;">Shoshilinch holat</h4>
           <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">
-            For life-threatening emergencies, contact the national dispatch line immediately.
+            Hayotga xavf boʻlsa, klinikaga emas, darhol tez yordamga qoʻngʻiroq qiling.
           </p>
           <div style="font-weight: 800; font-size: 1.2rem; color: var(--red-emergency);">
-            Tel: 911 / 103
+            Tez yordam: 103
           </div>
         </div>
       </div>
 
       <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle); padding-top: 2rem; font-size: 0.82rem; color: var(--text-muted); flex-wrap: wrap; gap: 1rem;">
         <div>
-          © 2026 MEDICURA HEALTHCARE SYSTEMS. ALL RIGHTS RESERVED. HIPAA & HL7 CERTIFIED.
+          © 2026 Davo klinikasi. UI namunasi: klinika va shifokorlar oʻylab topilgan.
         </div>
         <div>
-          MEDICAL LICENSE #MED-2026-9041 • JOINT COMMISSION ACCREDITED
+          Toshkent, Mirzo Ulugʻbek tumani, Buyuk Ipak yoʻli koʻchasi, 64-uy
         </div>
       </div>
     </div>
-  </footer>
+  <p class="photo-credits" style="font-size:12px;opacity:.7;margin:12px 0 0">Suratlar: <a href="https://commons.wikimedia.org/wiki/File:COVID_and_flu_clinic_at_Kaiser_Permanente_Petaluma_Medical_Offices_-_October_2023_-_Sarah_Stierch_02.jpg" target="_blank" rel="noopener" style="color:inherit">Missvain</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:20190202_GCC_%40_Moss_Dental_Clinic_-_32122740377.jpg" target="_blank" rel="noopener" style="color:inherit">Germanna CC</a> (CC BY 2.0) — Wikimedia Commons.</p>
+</footer>
 
   <!-- ==========================================================================
        APPOINTMENT BOOKING MODAL
@@ -415,50 +417,50 @@
     <div class="medical-modal-card">
       <div class="modal-head">
         <div>
-          <span style="font-size: 0.75rem; text-transform: uppercase; color: var(--teal-primary); font-weight: 700;">Clinical Booking</span>
-          <h3 style="font-size: 1.35rem; margin-top: 0.2rem;">Schedule Patient Consultation</h3>
+          <span style="font-size: 0.75rem; text-transform: uppercase; color: var(--teal-primary); font-weight: 700;">Qabulga yozilish</span>
+          <h3 style="font-size: 1.35rem; margin-top: 0.2rem;">Shifokor qabuliga yozilish</h3>
         </div>
-        <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+        <button class="modal-close-btn" aria-label="Yopish">&times;</button>
       </div>
 
       <div class="modal-form-body">
         <form id="appointmentBookingForm">
           <div style="margin-bottom: 1.2rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Patient Full Name</label>
-            <input type="text" required placeholder="Elena Vance" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-medium); font-family: var(--font-main); outline: none;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Ism va familiya</label>
+            <input type="text" required placeholder="Masalan: Dilnoza Karimova" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-medium); font-family: var(--font-main); outline: none;">
           </div>
 
           <div style="margin-bottom: 1.2rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Contact Email or Phone</label>
-            <input type="text" required placeholder="patient@domain.com / +1 (555) 019-2831" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-medium); font-family: var(--font-main); outline: none;">
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Telefon raqam</label>
+            <input type="text" required placeholder="+998 90 123 45 67" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-medium); font-family: var(--font-main); outline: none;">
           </div>
 
           <div style="margin-bottom: 1.2rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Select Attending Doctor</label>
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Shifokor</label>
             <select id="apptDoctorSelect" style="width: 100%; padding: 0.75rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-medium); font-family: var(--font-main); outline: none;">
-              <option>Dr. Sarah Jenkins, MD, FACC (Cardiology)</option>
-              <option>Dr. Marcus Vance, MD, PhD (Neurology)</option>
-              <option>Dr. Aaliyah Patel, MD, FAAP (Pediatrics)</option>
-              <option>Dr. Henrik Lindholm, MD (Orthopedics)</option>
+              <option>Dr. Nodira Qosimova (kardiolog)</option>
+              <option>Dr. Bahrom Toʻxtayev (nevrolog)</option>
+              <option>Dr. Shahlo Ergasheva (pediatr)</option>
+              <option>Dr. Ulugʻbek Hamroyev (ortoped)</option>
             </select>
           </div>
 
           <div style="margin-bottom: 1.5rem;">
-            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Consultation Mode</label>
+            <label style="display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; margin-bottom: 0.4rem; color: var(--text-secondary);">Qabul turi</label>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
               <label style="display: flex; align-items: center; gap: 0.5rem; background: var(--bg-secondary); padding: 0.7rem; border-radius: var(--radius-sm); border: 1px solid var(--border-teal); cursor: pointer;">
                 <input type="radio" name="apptMode" value="clinic" checked>
-                <span style="font-size: 0.85rem; font-weight: 600;">In-Person Clinic</span>
+                <span style="font-size: 0.85rem; font-weight: 600;">Klinikada</span>
               </label>
               <label style="display: flex; align-items: center; gap: 0.5rem; background: var(--bg-secondary); padding: 0.7rem; border-radius: var(--radius-sm); border: 1px solid var(--border-teal); cursor: pointer;">
                 <input type="radio" name="apptMode" value="telehealth">
-                <span style="font-size: 0.85rem; font-weight: 600;">HD Telehealth Video</span>
+                <span style="font-size: 0.85rem; font-weight: 600;">Video orqali</span>
               </label>
             </div>
           </div>
 
           <button type="submit" class="btn-med btn-teal" style="width: 100%; padding: 0.85rem;">
-            Generate Digital Patient Pass ✚
+            Yozilish
           </button>
         </form>
       </div>

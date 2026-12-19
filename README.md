@@ -1,26 +1,33 @@
-# MEDICURA OS — Medical Management & Clinical Web Platform
+# Davo klinikasi
 
-A pristine, state-of-the-art medical operations, clinical management, and doctor booking web platform.
+Mirzo Ulugʻbek tumanidagi oilaviy klinika uchun sayt.
 
-![Medicura Preview](./assets/images/doctor-hero.jpg)
+Sayt: https://medicura-medical-platform.vercel.app
 
-## Features
-- **Pristine Clinical Aesthetic**: Clinical Medical Teal (#0d9488), Medical Navy, Mint Ice background, and high-contrast WCAG AAA accessibility.
-- **Top Hospital Status Ticker**: Real-time ER wait times, ICU bed availability, and 24/7 emergency dispatch contact.
-- **Live ECG Vitals Telemetry**: Animated SVG ECG heartbeat line, resting BPM, SpO2, and blood pressure monitor.
-- **Smart Symptom Triage**: Algorithmic symptom routing matching patients to specialized clinical units.
-- **Doctor & Specialist Directory**: Filter by department (Cardiology, Neurology, Pediatrics, Orthopedics) with ratings and instant scheduling.
-- **Interactive BMI & Preventative Health Lab**: Real-time height & weight sliders with WHO diagnostic categorization.
-- **Appointment Scheduling Modal**: Booking for in-person consultations and HD telehealth sessions.
-- **Theme Switcher**: Clinical Daylight, Surgeon Dark, and Calming Sage Mint modes.
+## Nimalar bor
 
-## Local Server
-```bash
-node serve.js
-# Runs at http://localhost:7000
+- Shifokorlar va ularning qabul vaqtlari
+- Xizmatlar va narxlar soʻmda
+- Qabulga yozilish formasi (+998 raqam tekshiruvi bilan)
+- Mobil menyu va moslashuvchan dizayn
+
+## Ishga tushirish
+
+Oddiy HTML, CSS va JavaScript — yigʻish (build) shart emas. `index.html` faylini brauzerda oching yoki istalgan statik serverda ishga tushiring:
+
+```
+npx serve .
 ```
 
-## Vercel Deployment
-```bash
-npx vercel --prod
-```
+Ikonkalar: Font Awesome 6.5.2.
+
+## Suratlar
+
+Wikimedia Commonsʼdan, erkin litsenziyada:
+
+- [Missvain](https://commons.wikimedia.org/wiki/File:COVID_and_flu_clinic_at_Kaiser_Permanente_Petaluma_Medical_Offices_-_October_2023_-_Sarah_Stierch_02.jpg) — CC BY 4.0
+- [Germanna CC](https://commons.wikimedia.org/wiki/File:20190202_GCC_%40_Moss_Dental_Clinic_-_32122740377.jpg) — CC BY 2.0
+
+## Eslatma
+
+Bu UI namunasi. Tashkilot nomi, odamlar, manzil, narxlar va fikrlar oʻylab topilgan, haqiqiy biznesga aloqasi yoʻq.
